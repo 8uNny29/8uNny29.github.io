@@ -33,6 +33,8 @@ src/js/main.js          Interaktivitas (tema, menu mobile, smooth scroll, salin 
 src/css/input.css       Tailwind + komponen kustom
 public/assets/          Foto profil, CV, favicon (disalin ke dist/assets/)
 .github/workflows/      Workflow deploy GitHub Pages
+DESIGN.md               Standar warna, tipografi, komponen, dan aksesibilitas
+PRD.md                  Sumber acuan konten dan batasan proyek
 ```
 
 ## Aktivasi GitHub Pages

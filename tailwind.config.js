@@ -11,29 +11,29 @@ export default {
   theme: {
     extend: {
       colors: {
-        paper: '#F2F4EF',
-        surface: '#FAFBF8',
-        ink: '#12211C',
-        muted: '#4A5A54',
-        line: '#6E7C75',
-        pine: {
-          DEFAULT: '#0F4A3A',
-          deep: '#0B3A2E',
+        paper: '#F2F6FB',
+        surface: '#FAFCFF',
+        ink: '#0E1C2C',
+        muted: '#46596D',
+        line: '#6C8095',
+        navy: {
+          DEFAULT: '#0B4A7F',
+          deep: '#08365E',
         },
-        amber: {
-          DEFAULT: '#9A5B10',
-          bright: '#F0B45A',
+        accent: {
+          DEFAULT: '#0B6AA8',
+          bright: '#8CCBFF',
         },
         night: {
-          DEFAULT: '#0C1512',
-          raised: '#12251F',
-          ink: '#E9F0EA',
-          muted: '#B7C8BF',
-          line: '#7E9189',
+          DEFAULT: '#091421',
+          raised: '#11243A',
+          ink: '#E8F1FB',
+          muted: '#AEC1D6',
+          line: '#7089A4',
         },
-        mint: {
-          DEFAULT: '#8AD4B4',
-          deep: '#6FC09C',
+        sky: {
+          DEFAULT: '#7CC4FF',
+          deep: '#5FB0F5',
         },
       },
       fontFamily: {

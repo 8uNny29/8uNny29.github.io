@@ -44,14 +44,14 @@
   }
 
   ::selection {
-    background-color: #0f4a3a;
-    color: #f7faf7;
+    background-color: #0b4a7f;
+    color: #f4f8fc;
   }
 
   @supports (color: light-dark(#000, #fff)) {
     ::selection {
-      background-color: light-dark(#0f4a3a, #8ad4b4);
-      color: light-dark(#f7faf7, #081a14);
+      background-color: light-dark(#0b4a7f, #7cc4ff);
+      color: light-dark(#f4f8fc, #06111e);
     }
   }
 
@@ -72,7 +72,7 @@
 
 @layer components {
   .nav-link {
-    @apply inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-muted transition-colors hover:bg-ink/5 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:text-night-muted dark:hover:bg-night-ink/10 dark:hover:text-night-ink dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15;
+    @apply inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-muted transition-colors hover:bg-ink/5 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:text-night-muted dark:hover:bg-night-ink/10 dark:hover:text-night-ink dark:focus-visible:ring-sky dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15;
   }
 
   .nav-link.is-active {
@@ -80,11 +80,11 @@
   }
 
   .mobile-link {
-    @apply flex min-h-11 items-center rounded-md px-3 text-base font-medium text-ink transition-colors hover:bg-ink/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:text-night-ink dark:hover:bg-night-ink/10 dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15;
+    @apply flex min-h-11 items-center rounded-md px-3 text-base font-medium text-ink transition-colors hover:bg-ink/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:text-night-ink dark:hover:bg-night-ink/10 dark:focus-visible:ring-sky dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15;
   }
 
   .mobile-link.is-active {
-    @apply bg-pine text-paper hover:bg-pine hover:text-paper dark:bg-mint dark:text-night dark:hover:bg-mint dark:hover:text-night;
+    @apply bg-navy text-paper hover:bg-navy hover:text-paper dark:bg-sky dark:text-night dark:hover:bg-sky dark:hover:text-night;
   }
 
   .skill-chip {
@@ -96,19 +96,19 @@
   }
 
   .contact-link {
-    @apply block min-h-11 rounded-lg border border-paper/50 bg-pine-deep/40 px-4 py-3 text-paper transition-colors hover:bg-pine-deep/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-bright focus-visible:ring-offset-2 focus-visible:ring-offset-pine active:bg-pine-deep dark:border-night-line dark:bg-night dark:text-night-ink dark:hover:bg-night/70 dark:focus-visible:ring-offset-night-raised dark:active:bg-night;
+    @apply block min-h-11 rounded-lg border border-paper/50 bg-navy-deep/40 px-4 py-3 text-paper transition-colors hover:bg-navy-deep/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-bright focus-visible:ring-offset-2 focus-visible:ring-offset-navy active:bg-navy-deep dark:border-night-line dark:bg-night dark:text-night-ink dark:hover:bg-night/70 dark:focus-visible:ring-offset-night-raised dark:active:bg-night;
   }
 
   .footer-link {
-    @apply inline-flex min-h-11 items-center rounded-md px-2 text-muted transition-colors hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:text-ink dark:text-night-muted dark:hover:text-night-ink dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night dark:active:text-night-ink;
+    @apply inline-flex min-h-11 items-center rounded-md px-2 text-muted transition-colors hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:text-ink dark:text-night-muted dark:hover:text-night-ink dark:focus-visible:ring-sky dark:focus-visible:ring-offset-night dark:active:text-night-ink;
   }
 
   .copy-button {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-paper/50 bg-pine-deep/40 px-4 py-2 text-sm font-semibold text-paper transition-colors hover:bg-pine-deep/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-bright focus-visible:ring-offset-2 focus-visible:ring-offset-pine active:bg-pine-deep dark:border-night-line dark:bg-night dark:text-night-ink dark:hover:bg-night/70 dark:focus-visible:ring-offset-night-raised dark:active:bg-night;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-paper/50 bg-navy-deep/40 px-4 py-2 text-sm font-semibold text-paper transition-colors hover:bg-navy-deep/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-bright focus-visible:ring-offset-2 focus-visible:ring-offset-navy active:bg-navy-deep dark:border-night-line dark:bg-night dark:text-night-ink dark:hover:bg-night/70 dark:focus-visible:ring-offset-night-raised dark:active:bg-night;
   }
 
   .toast {
-    @apply pointer-events-none fixed inset-x-4 bottom-4 z-[60] mx-auto flex max-w-sm translate-y-2 items-center justify-center gap-2 rounded-lg bg-ink px-4 py-3 text-sm font-medium text-paper opacity-0 shadow-lg transition duration-200 dark:bg-mint dark:text-night;
+    @apply pointer-events-none fixed inset-x-4 bottom-4 z-[60] mx-auto flex max-w-sm translate-y-2 items-center justify-center gap-2 rounded-lg bg-ink px-4 py-3 text-sm font-medium text-paper opacity-0 shadow-lg transition duration-200 dark:bg-sky dark:text-night;
   }
 
   .toast.is-visible {

@@ -35,7 +35,7 @@ function syncThemeUI() {
   themeToggleLabel.textContent = nextLabel
   themeToggle.setAttribute('aria-label', `Ganti ke ${nextLabel.toLowerCase()}`)
 
-  const themeColor = scheme === 'dark' ? '#0C1512' : '#F2F4EF'
+  const themeColor = scheme === 'dark' ? '#091421' : '#F2F6FB'
   document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
     meta.setAttribute('content', themeColor)
   })
