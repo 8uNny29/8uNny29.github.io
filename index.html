@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('color-scheme')
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = savedTheme
+        }
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="Portofolio Muhammad Rafi Rabani, IT Support & Data Operations Specialist di Bandung Barat. Keahlian jaringan komputer, administrasi server, maintenance hardware, dan Microsoft Excel."
+    />
+    <meta name="author" content="Muhammad Rafi Rabani" />
+    <meta name="theme-color" content="#F2F4EF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0C1512" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Muhammad Rafi Rabani | IT Support & Data Operations Specialist" />
+    <meta
+      property="og:description"
+      content="Lulusan TKJ yang terbiasa mengelola puluhan perangkat komputer, jaringan, dan data operasional. Lihat keahlian, pengalaman, dan studi kasus teknis."
+    />
+    <meta property="og:image" content="./assets/portrait.webp" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Muhammad Rafi Rabani | IT Support & Data Operations Specialist" />
+    <meta
+      name="twitter:description"
+      content="Lulusan TKJ yang terbiasa mengelola puluhan perangkat komputer, jaringan, dan data operasional."
+    />
+
+    <title>Muhammad Rafi Rabani | IT Support & Data Operations Specialist</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="./src/css/input.css" />
+  </head>
+  <body class="bg-paper font-body text-ink antialiased dark:bg-night dark:text-night-ink">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-pine focus:px-4 focus:py-3 focus:text-paper focus:outline-none focus:ring-2 focus:ring-amber focus:ring-offset-2 focus:ring-offset-paper dark:focus:bg-mint dark:focus:text-night dark:focus:ring-offset-night"
+      >Langsung ke konten utama</a
+    >
+
+    <!-- ============ HEADER / NAVBAR ============ -->
+    <header
+      id="site-header"
+      class="sticky top-0 z-50 border-b border-ink/10 bg-paper/95 transition-colors duration-200 dark:border-night-ink/10 dark:bg-night/95"
+    >
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+        <a
+          href="#hero"
+          class="group inline-flex min-h-11 min-w-11 items-center gap-2.5 rounded-md font-display text-base font-semibold tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night"
+          aria-label="Muhammad Rafi Rabani, kembali ke awal halaman"
+        >
+          <span
+            aria-hidden="true"
+            class="grid h-9 w-9 place-items-center rounded-md bg-pine font-mono text-xs font-medium text-paper dark:bg-mint dark:text-night"
+            >MR</span
+          >
+          <span class="hidden sm:inline">Rafi Rabani</span>
+        </a>
+
+        <nav class="hidden items-center gap-1 lg:flex" aria-label="Navigasi utama">
+          <a href="#tentang" data-nav-link class="nav-link">Tentang</a>
+          <a href="#keahlian" data-nav-link class="nav-link">Keahlian</a>
+          <a href="#pengalaman" data-nav-link class="nav-link">Pengalaman</a>
+          <a href="#studi-kasus" data-nav-link class="nav-link">Studi Kasus</a>
+          <a href="#pendidikan" data-nav-link class="nav-link">Pendidikan</a>
+          <a href="#kontak" data-nav-link class="nav-link">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Ganti ke mode gelap"
+            class="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-md border border-line px-2.5 text-sm font-medium text-ink transition-colors hover:bg-ink/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:border-night-line dark:text-night-ink dark:hover:bg-night-ink/10 dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15"
+          >
+            <svg
+              class="h-5 w-5 dark:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg
+              class="hidden h-5 w-5 dark:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z" />
+            </svg>
+            <span class="sr-only sm:not-sr-only" id="theme-toggle-label">Mode gelap</span>
+          </button>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="inline-flex min-h-11 items-center gap-2 rounded-md border border-line px-3 text-sm font-medium text-ink transition-colors hover:bg-ink/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:border-night-line dark:text-night-ink dark:hover:bg-night-ink/10 dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15 lg:hidden"
+          >
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav
+        id="mobile-menu"
+        class="hidden border-t border-ink/10 bg-paper px-4 pb-4 pt-2 dark:border-night-ink/10 dark:bg-night lg:hidden"
+        aria-label="Navigasi seluler"
+      >
+        <ul class="flex flex-col gap-1">
+          <li><a href="#tentang" data-nav-link class="mobile-link">Tentang</a></li>
+          <li><a href="#keahlian" data-nav-link class="mobile-link">Keahlian</a></li>
+          <li><a href="#pengalaman" data-nav-link class="mobile-link">Pengalaman</a></li>
+          <li><a href="#studi-kasus" data-nav-link class="mobile-link">Studi Kasus</a></li>
+          <li><a href="#pendidikan" data-nav-link class="mobile-link">Pendidikan</a></li>
+          <li><a href="#kontak" data-nav-link class="mobile-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- ============ HERO ============ -->
+      <section id="hero" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 dark:border-night-ink/10">
+        <div class="mx-auto grid max-w-6xl gap-10 px-4 pb-16 pt-10 sm:px-6 sm:pb-20 sm:pt-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-14 lg:pb-24 lg:pt-20 lg:px-8">
+          <div class="min-w-0">
+            <p class="font-mono text-sm text-muted dark:text-night-muted">
+              Bandung Barat, Jawa Barat
+            </p>
+            <h1
+              class="mt-4 font-display text-[2.5rem] font-bold leading-[1.05] tracking-[-0.02em] text-ink sm:text-6xl lg:text-[4.25rem] dark:text-night-ink"
+            >
+              Muhammad Rafi Rabani
+            </h1>
+            <p class="mt-4 font-display text-xl font-medium leading-snug text-pine sm:text-2xl dark:text-mint">
+              IT Support &amp; Data Operations Specialist
+            </p>
+            <p class="mt-5 max-w-[60ch] text-base leading-relaxed text-muted sm:text-lg dark:text-night-muted">
+              Lulusan Teknik Komputer dan Jaringan (TKJ) yang memiliki minat tinggi dalam administrasi
+              sistem dan infrastruktur IT. Terbiasa mengelola puluhan perangkat komputer, jaringan,
+              serta memecahkan masalah teknis secara efisien. Siap berkontribusi dalam menjaga
+              stabilitas dan performa sistem IT yang andal.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href="./assets/CV_Muhammad_Rafi_Rabani.pdf"
+                download
+                class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-pine px-5 text-sm font-semibold text-paper transition-colors hover:bg-pine-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-pine-deep dark:bg-mint dark:text-night dark:hover:bg-mint-deep dark:focus-visible:ring-offset-night"
+              >
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+                </svg>
+                Unduh CV (PDF)
+              </a>
+              <a
+                href="#kontak"
+                class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-line px-5 text-sm font-semibold text-ink transition-colors hover:bg-ink/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-ink/10 dark:border-night-line dark:text-night-ink dark:hover:bg-night-ink/10 dark:focus-visible:ring-mint dark:focus-visible:ring-offset-night dark:active:bg-night-ink/15"
+              >
+                Hubungi saya
+              </a>
+            </div>
+          </div>
+
+          <figure class="relative mx-auto w-full max-w-sm lg:max-w-md">
+            <div
+              aria-hidden="true"
+              class="absolute -bottom-3 -right-3 h-full w-full rounded-2xl border border-pine/40 dark:border-mint/40"
+            ></div>
+            <div class="relative overflow-hidden rounded-2xl bg-white ring-1 ring-line dark:ring-night-line">
+              <img
+                src="./assets/portrait.webp"
+                alt="Foto profil Muhammad Rafi Rabani memakai jas hitam dan kemeja putih"
+                width="640"
+                height="640"
+                fetchpriority="high"
+                decoding="async"
+                class="aspect-square h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption
+              class="relative mt-5 flex items-center justify-between gap-3 border-t border-ink/10 pt-3 font-mono text-xs text-muted dark:border-night-ink/10 dark:text-night-muted"
+            >
+              <span>Foto profil</span>
+              <span>Bandung Barat, ID</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ TENTANG ============ -->
+      <section id="tentang" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-20 dark:border-night-ink/10">
+        <div class="mx-auto grid max-w-6xl gap-6 px-4 sm:px-6 md:grid-cols-[minmax(0,12rem)_minmax(0,1fr)] md:gap-10 lg:px-8">
+          <div>
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl dark:text-night-ink">
+              Tentang
+            </h2>
+          </div>
+          <div class="min-w-0">
+            <p class="max-w-[65ch] text-base leading-relaxed text-ink/90 sm:text-lg dark:text-night-ink/90">
+              Saya terbiasa bekerja dengan dua hal yang harus sama-sama andal: perangkat dan data.
+              Selama PKL di SMKS Bina Siswa 2 Cililin, saya melakukan maintenance dan troubleshooting
+              puluhan komputer, memetakan skema jaringan lokal, dan mengonfigurasi komputer untuk
+              ANBK. Di pekerjaan data entry, saya mengelola ribuan entri di Microsoft Excel dengan
+              verifikasi ganda.
+            </p>
+            <dl class="mt-8 grid gap-5 border-t border-ink/10 pt-6 sm:grid-cols-3 dark:border-night-ink/10">
+              <div>
+                <dt class="font-mono text-xs text-muted dark:text-night-muted">Lokasi</dt>
+                <dd class="mt-1 text-sm font-medium text-ink dark:text-night-ink">Bandung Barat, Jawa Barat</dd>
+              </div>
+              <div>
+                <dt class="font-mono text-xs text-muted dark:text-night-muted">Pendidikan</dt>
+                <dd class="mt-1 text-sm font-medium text-ink dark:text-night-ink">SMKS Bina Siswa 2 Cililin, TKJ</dd>
+              </div>
+              <div>
+                <dt class="font-mono text-xs text-muted dark:text-night-muted">Fokus kerja</dt>
+                <dd class="mt-1 text-sm font-medium text-ink dark:text-night-ink">IT Support &amp; Data Operations</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ KEAHLIAN ============ -->
+      <section id="keahlian" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-24 dark:border-night-ink/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl dark:text-night-ink">
+              Keahlian
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-muted dark:text-night-muted">
+              Enam keahlian teknis dari pengalaman kerja, ditambah lima kemampuan interpersonal.
+            </p>
+          </div>
+
+          <div class="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-14">
+            <div>
+              <h3 class="font-display text-lg font-semibold text-ink dark:text-night-ink">Teknis</h3>
+              <dl class="mt-4 divide-y divide-ink/10 border-y border-ink/10 dark:divide-night-ink/10 dark:border-night-ink/10">
+                <div class="grid gap-1.5 py-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:gap-5">
+                  <dt class="font-medium text-ink dark:text-night-ink">Jaringan Komputer</dt>
+                  <dd class="text-sm leading-relaxed text-muted dark:text-night-muted">
+                    LAN, TCP/IP, Firewall. Konfigurasi jaringan lokal dan kesiapan infrastruktur ANBK.
+                  </dd>
+                </div>
+                <div class="grid gap-1.5 py-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:gap-5">
+                  <dt class="font-medium text-ink dark:text-night-ink">Administrasi Server</dt>
+                  <dd class="text-sm leading-relaxed text-muted dark:text-night-muted">
+                    Windows Server dan Remote Desktop (RDP).
+                  </dd>
+                </div>
+                <div class="grid gap-1.5 py-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:gap-5">
+                  <dt class="font-medium text-ink dark:text-night-ink">Maintenance Hardware</dt>
+                  <dd class="text-sm leading-relaxed text-muted dark:text-night-muted">
+                    Perawatan dan perbaikan puluhan perangkat komputer.
+                  </dd>
+                </div>
+                <div class="grid gap-1.5 py-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:gap-5">
+                  <dt class="font-medium text-ink dark:text-night-ink">Troubleshooting Hardware</dt>
+                  <dd class="text-sm leading-relaxed text-muted dark:text-night-muted">
+                    Diagnosis dan pemecahan masalah teknis perangkat.
+                  </dd>
+                </div>
+                <div class="grid gap-1.5 py-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:gap-5">
+                  <dt class="font-medium text-ink dark:text-night-ink">Microsoft Office</dt>
+                  <dd class="text-sm leading-relaxed text-muted dark:text-night-muted">
+                    Microsoft Excel (input massal, verifikasi ganda, pembersihan, penyaringan,
+                    rekapitulasi data) dan Microsoft Word. Akurasi data dengan angka kesalahan ditekan
+                    hingga 1%.
+                  </dd>
+                </div>
+                <div class="grid gap-1.5 py-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:gap-5">
+                  <dt class="font-medium text-ink dark:text-night-ink">Pemrograman Dasar</dt>
+                  <dd class="text-sm leading-relaxed text-muted dark:text-night-muted">
+                    Dasar pemrograman untuk mendukung pekerjaan teknis.
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="min-w-0">
+              <h3 class="font-display text-lg font-semibold text-ink dark:text-night-ink">Interpersonal</h3>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="skill-chip">Problem Solving</li>
+                <li class="skill-chip">Customer Support</li>
+                <li class="skill-chip">Berpikir Kritis</li>
+                <li class="skill-chip">Manajemen Waktu</li>
+                <li class="skill-chip">Adaptif</li>
+              </ul>
+              <p class="mt-6 max-w-[42ch] text-sm leading-relaxed text-muted dark:text-night-muted">
+                Kemampuan ini dipakai saat menangani kendala pengguna, memilah prioritas perbaikan,
+                dan mengejar tenggat entri data.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PENGALAMAN ============ -->
+      <section id="pengalaman" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-24 dark:border-night-ink/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl dark:text-night-ink">
+              Pengalaman Kerja
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-muted dark:text-night-muted">
+              Dua peran: dukungan IT di lingkungan sekolah dan pengelolaan data operasional.
+            </p>
+          </div>
+
+          <ol class="relative mt-10 max-w-3xl border-l border-ink/15 pl-6 sm:pl-8 dark:border-night-ink/15">
+            <li class="relative pb-10 last:pb-0">
+              <span
+                aria-hidden="true"
+                class="absolute -left-[1.6875rem] top-1.5 h-3 w-3 rounded-full border-2 border-paper bg-pine sm:-left-[2.1875rem] dark:border-night dark:bg-mint"
+              ></span>
+              <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                <h3 class="font-display text-lg font-semibold text-ink dark:text-night-ink">
+                  IT Support Intern
+                  <span class="block text-base font-medium text-muted sm:inline sm:font-normal dark:text-night-muted">
+                    <span class="hidden sm:inline">, </span>SMKS Bina Siswa 2 Cililin
+                  </span>
+                </h3>
+                <p class="shrink-0 font-mono text-sm text-pine dark:text-mint">
+                  <time datetime="2025-07">Jul 2025</time> – <time datetime="2025-09">Sep 2025</time>
+                </p>
+              </div>
+              <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted sm:text-base dark:text-night-muted">
+                <li>
+                  Melakukan maintenance, troubleshooting, dan perbaikan puluhan perangkat komputer dan
+                  jaringan.
+                </li>
+                <li>
+                  Merancang dan mendokumentasikan pemetaan skema jaringan lokal secara terstruktur
+                  untuk mempercepat waktu pemecahan masalah secara signifikan.
+                </li>
+                <li>
+                  Mengonfigurasi puluhan komputer untuk pelaksanaan ANBK, memastikan seluruh rangkaian
+                  ujian nasional berjalan lancar tanpa kendala downtime atau putus jaringan.
+                </li>
+              </ul>
+            </li>
+
+            <li class="relative">
+              <span
+                aria-hidden="true"
+                class="absolute -left-[1.6875rem] top-1.5 h-3 w-3 rounded-full border-2 border-paper bg-pine sm:-left-[2.1875rem] dark:border-night dark:bg-mint"
+              ></span>
+              <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                <h3 class="font-display text-lg font-semibold text-ink dark:text-night-ink">
+                  Data Entry
+                  <span class="block text-base font-medium text-muted sm:inline sm:font-normal dark:text-night-muted">
+                    <span class="hidden sm:inline">, </span>Freelance
+                  </span>
+                </h3>
+                <p class="shrink-0 font-mono text-sm text-pine dark:text-mint">
+                  <time datetime="2020-03">Mar 2020</time> – Sekarang
+                </p>
+              </div>
+              <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted sm:text-base dark:text-night-muted">
+                <li>
+                  Menginput dan mengelola ribuan entri data secara massal ke dalam Microsoft Excel
+                  dengan tingkat kedisiplinan dan pengerjaan tepat waktu.
+                </li>
+                <li>
+                  Menjaga akurasi data dengan metode verifikasi ganda, menekan angka kesalahan data
+                  hingga 1%.
+                </li>
+                <li>
+                  Melakukan pembersihan, penyaringan, dan rekapitulasi data guna memastikan data tetap
+                  konsisten.
+                </li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ STUDI KASUS ============ -->
+      <section id="studi-kasus" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-24 dark:border-night-ink/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl dark:text-night-ink">
+              Studi Kasus Teknis
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-muted dark:text-night-muted">
+              Masalah, pendekatan, dan hasil dari pekerjaan yang tercantum di pengalaman kerja.
+            </p>
+          </div>
+
+          <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <article class="case-card md:col-span-2 lg:col-span-1">
+              <h3 class="font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
+                Kesiapan Infrastruktur &amp; Topologi Jaringan ANBK
+              </h3>
+              <dl class="mt-5 space-y-4 text-sm leading-relaxed">
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Konteks</dt>
+                  <dd class="mt-1 text-muted dark:text-night-muted">
+                    Pelaksanaan Asesmen Nasional Berbasis Komputer (ANBK) di lingkungan sekolah.
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Pendekatan</dt>
+                  <dd class="mt-1 text-muted dark:text-night-muted">
+                    Pemetaan skema jaringan lokal, konfigurasi puluhan komputer, pengecekan
+                    konektivitas.
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Hasil</dt>
+                  <dd class="mt-1 font-medium text-ink dark:text-night-ink">
+                    Rangkaian ujian berjalan lancar tanpa downtime atau putus jaringan.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="case-card md:col-span-1 lg:col-span-1">
+              <h3 class="font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
+                Standarisasi &amp; Pembersihan Dataset Massal Excel
+              </h3>
+              <dl class="mt-5 space-y-4 text-sm leading-relaxed">
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Konteks</dt>
+                  <dd class="mt-1 text-muted dark:text-night-muted">
+                    Pengelolaan ribuan entri data operasional.
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Pendekatan</dt>
+                  <dd class="mt-1 text-muted dark:text-night-muted">
+                    Pembersihan, penyaringan, rekapitulasi, dan verifikasi ganda.
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Hasil</dt>
+                  <dd class="mt-1 font-medium text-ink dark:text-night-ink">
+                    Data konsisten dengan angka kesalahan ditekan hingga 1%, pengerjaan tepat waktu.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="case-card md:col-span-1 lg:col-span-1">
+              <h3 class="font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
+                Administrasi Dasar Windows Server &amp; RDP
+              </h3>
+              <dl class="mt-5 space-y-4 text-sm leading-relaxed">
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Konteks</dt>
+                  <dd class="mt-1 text-muted dark:text-night-muted">
+                    Kebutuhan administrasi server dan akses jarak jauh.
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Pendekatan</dt>
+                  <dd class="mt-1 text-muted dark:text-night-muted">
+                    Administrasi dasar Windows Server dan konfigurasi Remote Desktop (RDP).
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-xs text-pine dark:text-mint">Hasil</dt>
+                  <dd class="mt-1 font-medium text-ink dark:text-night-ink">
+                    Pengelolaan perangkat dan akses jarak jauh berjalan tertib.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PENDIDIKAN ============ -->
+      <section id="pendidikan" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-20 dark:border-night-ink/10">
+        <div class="mx-auto grid max-w-6xl gap-6 px-4 sm:px-6 md:grid-cols-[minmax(0,12rem)_minmax(0,1fr)] md:gap-10 lg:px-8">
+          <div>
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl dark:text-night-ink">
+              Pendidikan
+            </h2>
+          </div>
+          <div class="min-w-0 rounded-xl border border-line bg-surface p-6 sm:p-7 dark:border-night-line dark:bg-night-raised">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+              <h3 class="font-display text-lg font-semibold text-ink dark:text-night-ink">
+                SMKS Bina Siswa 2 Cililin
+              </h3>
+              <p class="shrink-0 font-mono text-sm text-pine dark:text-mint">
+                <time datetime="2023-07">Jul 2023</time> – <time datetime="2026-05">Mei 2026</time>
+              </p>
+            </div>
+            <p class="mt-2 text-base text-muted dark:text-night-muted">
+              Teknik Komputer dan Jaringan (TKJ)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ KONTAK ============ -->
+      <section id="kontak" tabindex="-1" class="scroll-mt-20 py-14 sm:py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-8 rounded-2xl bg-pine px-5 py-10 text-paper sm:px-8 sm:py-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-12 lg:px-12 dark:bg-night-raised dark:text-night-ink">
+            <div>
+              <h2 class="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
+                Ada perangkat atau data yang perlu ditangani?
+              </h2>
+              <p class="mt-3 max-w-[48ch] text-base leading-relaxed text-paper/85 dark:text-night-muted">
+                Kirim pesan lewat email atau WhatsApp untuk ketersediaan dan detail pekerjaan.
+              </p>
+              <p class="mt-4 font-mono text-sm text-paper/80 dark:text-night-muted">
+                Bandung Barat, Jawa Barat
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-3">
+              <li>
+                <div class="contact-link flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <a href="mailto:m.rafirabani29@gmail.com" class="min-w-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-bright focus-visible:ring-offset-2 focus-visible:ring-offset-pine dark:focus-visible:ring-offset-night-raised">
+                    <span class="font-mono text-xs text-paper/75 dark:text-night-muted">Email</span>
+                    <span class="mt-0.5 block break-all font-medium">m.rafirabani29@gmail.com</span>
+                  </a>
+                  <button type="button" class="copy-button shrink-0" data-copy-email="m.rafirabani29@gmail.com">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="11" height="11" rx="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                    <span data-copy-label>Salin Email</span>
+                  </button>
+                </div>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6285129979655"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <span class="font-mono text-xs text-paper/75 dark:text-night-muted">WhatsApp</span>
+                  <span class="mt-0.5 block font-medium">085129979655</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="./assets/CV_Muhammad_Rafi_Rabani.pdf"
+                  download
+                  class="contact-link"
+                >
+                  <span class="font-mono text-xs text-paper/75 dark:text-night-muted">Dokumen</span>
+                  <span class="mt-0.5 block font-medium">Unduh CV (PDF)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-ink/10 py-8 dark:border-night-ink/10">
+      <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <p class="text-sm text-muted dark:text-night-muted">
+          <span class="font-display font-semibold text-ink dark:text-night-ink">Muhammad Rafi Rabani</span>
+          <span class="block sm:inline"> · Bandung Barat, Jawa Barat</span>
+        </p>
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+          <a href="mailto:m.rafirabani29@gmail.com" class="footer-link">Email</a>
+          <a
+            href="https://wa.me/6285129979655"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            >WhatsApp</a
+          >
+          <a href="#hero" class="footer-link">Kembali ke atas</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
