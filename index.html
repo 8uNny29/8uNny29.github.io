@@ -25,7 +25,7 @@
     <meta property="og:title" content="Muhammad Rafi Rabani | IT Support & Data Operations Specialist" />
     <meta
       property="og:description"
-      content="Lulusan TKJ yang terbiasa mengelola puluhan perangkat komputer, jaringan, dan data operasional. Lihat keahlian, pengalaman, dan studi kasus teknis."
+      content="Lulusan TKJ yang terbiasa mengelola puluhan perangkat komputer, jaringan, dan data operasional. Lihat keahlian, pengalaman, dan proyek."
     />
     <meta property="og:image" content="./assets/portrait.webp" />
     <meta name="twitter:card" content="summary" />
@@ -76,7 +76,7 @@
           <a href="#tentang" data-nav-link class="nav-link">Tentang</a>
           <a href="#keahlian" data-nav-link class="nav-link">Keahlian</a>
           <a href="#pengalaman" data-nav-link class="nav-link">Pengalaman</a>
-          <a href="#studi-kasus" data-nav-link class="nav-link">Studi Kasus</a>
+          <a href="#proyek" data-nav-link class="nav-link">Proyek</a>
           <a href="#pendidikan" data-nav-link class="nav-link">Pendidikan</a>
           <a href="#kontak" data-nav-link class="nav-link">Kontak</a>
         </nav>
@@ -139,7 +139,7 @@
           <li><a href="#tentang" data-nav-link class="mobile-link">Tentang</a></li>
           <li><a href="#keahlian" data-nav-link class="mobile-link">Keahlian</a></li>
           <li><a href="#pengalaman" data-nav-link class="mobile-link">Pengalaman</a></li>
-          <li><a href="#studi-kasus" data-nav-link class="mobile-link">Studi Kasus</a></li>
+          <li><a href="#proyek" data-nav-link class="mobile-link">Proyek</a></li>
           <li><a href="#pendidikan" data-nav-link class="mobile-link">Pendidikan</a></li>
           <li><a href="#kontak" data-nav-link class="mobile-link">Kontak</a></li>
         </ul>
@@ -404,96 +404,99 @@
         </div>
       </section>
 
-      <!-- ============ STUDI KASUS ============ -->
-      <section id="studi-kasus" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-24 dark:border-night-ink/10">
+      <!-- ============ PROYEK ============ -->
+      <section id="proyek" tabindex="-1" class="scroll-mt-20 border-b border-ink/10 py-14 sm:py-16 lg:py-24 dark:border-night-ink/10">
         <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div class="max-w-2xl">
             <h2 class="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl dark:text-night-ink">
-              Studi Kasus Teknis
+              Proyek
             </h2>
             <p class="mt-3 text-base leading-relaxed text-muted dark:text-night-muted">
-              Masalah, pendekatan, dan hasil dari pekerjaan yang tercantum di pengalaman kerja.
+              Aplikasi mobile, toko online, dan otomasi yang saya bangun.
             </p>
           </div>
 
           <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            <article class="case-card md:col-span-2 lg:col-span-1">
-              <h3 class="font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
-                Kesiapan Infrastruktur &amp; Topologi Jaringan ANBK
+            <article class="project-card">
+              <p class="font-mono text-xs text-navy dark:text-sky">Aplikasi mobile</p>
+              <h3 class="mt-2 font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
+                Money Tracker
               </h3>
-              <dl class="mt-5 space-y-4 text-sm leading-relaxed">
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Konteks</dt>
-                  <dd class="mt-1 text-muted dark:text-night-muted">
-                    Pelaksanaan Asesmen Nasional Berbasis Komputer (ANBK) di lingkungan sekolah.
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Pendekatan</dt>
-                  <dd class="mt-1 text-muted dark:text-night-muted">
-                    Pemetaan skema jaringan lokal, konfigurasi puluhan komputer, pengecekan
-                    konektivitas.
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Hasil</dt>
-                  <dd class="mt-1 font-medium text-ink dark:text-night-ink">
-                    Rangkaian ujian berjalan lancar tanpa downtime atau putus jaringan.
-                  </dd>
-                </div>
-              </dl>
+              <p class="mt-3 text-sm leading-relaxed text-muted dark:text-night-muted">
+                Pelacak pengeluaran pribadi yang berjalan 100% offline dengan data tersimpan di
+                perangkat lewat SQLite. Mencatat transaksi, memantau kesehatan keuangan,
+                utang-piutang, target tabungan, dan transfer antar akun.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2" aria-label="Teknologi">
+                <li class="skill-chip">TypeScript</li>
+                <li class="skill-chip">React Native</li>
+                <li class="skill-chip">Expo</li>
+                <li class="skill-chip">SQLite</li>
+              </ul>
+              <div class="mt-auto pt-5">
+                <a
+                  href="https://github.com/8uNny29/Money-Tracker"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 4h6v6M20 4l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+                  </svg>
+                  Lihat repositori
+                </a>
+              </div>
             </article>
 
-            <article class="case-card md:col-span-1 lg:col-span-1">
-              <h3 class="font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
-                Standarisasi &amp; Pembersihan Dataset Massal Excel
+            <article class="project-card">
+              <p class="font-mono text-xs text-navy dark:text-sky">Toko online</p>
+              <h3 class="mt-2 font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
+                Norwah
               </h3>
-              <dl class="mt-5 space-y-4 text-sm leading-relaxed">
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Konteks</dt>
-                  <dd class="mt-1 text-muted dark:text-night-muted">
-                    Pengelolaan ribuan entri data operasional.
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Pendekatan</dt>
-                  <dd class="mt-1 text-muted dark:text-night-muted">
-                    Pembersihan, penyaringan, rekapitulasi, dan verifikasi ganda.
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Hasil</dt>
-                  <dd class="mt-1 font-medium text-ink dark:text-night-ink">
-                    Data konsisten dengan angka kesalahan ditekan hingga 1%, pengerjaan tepat waktu.
-                  </dd>
-                </div>
-              </dl>
+              <p class="mt-3 text-sm leading-relaxed text-muted dark:text-night-muted">
+                Toko busana modest untuk hijab, pashmina, ciput, dan mukena. Dilengkapi katalog
+                produk dengan kategori, keranjang, dan pemesanan langsung lewat WhatsApp.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2" aria-label="Teknologi">
+                <li class="skill-chip">Next.js</li>
+                <li class="skill-chip">React</li>
+              </ul>
+              <div class="mt-auto pt-5">
+                <a
+                  href="https://norwah.biz.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 4h6v6M20 4l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+                  </svg>
+                  Kunjungi situs
+                </a>
+              </div>
             </article>
 
-            <article class="case-card md:col-span-1 lg:col-span-1">
-              <h3 class="font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
-                Administrasi Dasar Windows Server &amp; RDP
+            <article class="project-card">
+              <p class="font-mono text-xs text-navy dark:text-sky">Otomasi</p>
+              <h3 class="mt-2 font-display text-lg font-semibold leading-snug text-ink dark:text-night-ink">
+                Medical Records Automation
               </h3>
-              <dl class="mt-5 space-y-4 text-sm leading-relaxed">
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Konteks</dt>
-                  <dd class="mt-1 text-muted dark:text-night-muted">
-                    Kebutuhan administrasi server dan akses jarak jauh.
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Pendekatan</dt>
-                  <dd class="mt-1 text-muted dark:text-night-muted">
-                    Administrasi dasar Windows Server dan konfigurasi Remote Desktop (RDP).
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-mono text-xs text-navy dark:text-sky">Hasil</dt>
-                  <dd class="mt-1 font-medium text-ink dark:text-night-ink">
-                    Pengelolaan perangkat dan akses jarak jauh berjalan tertib.
-                  </dd>
-                </div>
-              </dl>
+              <p class="mt-3 text-sm leading-relaxed text-muted dark:text-night-muted">
+                Otomasi browser headless untuk input data rekam medis.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2" aria-label="Teknologi">
+                <li class="skill-chip">Node.js</li>
+                <li class="skill-chip">Puppeteer</li>
+              </ul>
+              <div class="mt-auto pt-5">
+                <span class="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-muted dark:text-night-muted">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="5" y="11" width="14" height="10" rx="2" />
+                    <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+                  </svg>
+                  Repositori privat
+                </span>
+              </div>
             </article>
           </div>
         </div>

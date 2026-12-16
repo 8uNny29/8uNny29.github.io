@@ -91,8 +91,12 @@
     @apply inline-flex min-h-9 items-center rounded-md border border-line bg-surface px-3 text-sm font-medium text-ink dark:border-night-line dark:bg-night-raised dark:text-night-ink;
   }
 
-  .case-card {
+  .project-card {
     @apply flex flex-col rounded-xl border border-line bg-surface p-5 sm:p-6 dark:border-night-line dark:bg-night-raised;
+  }
+
+  .project-link {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-md text-sm font-semibold text-navy transition-colors hover:text-navy-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-surface active:text-navy-deep dark:text-sky dark:hover:text-sky-deep dark:focus-visible:ring-sky dark:focus-visible:ring-offset-night-raised dark:active:text-sky-deep;
   }
 
   .contact-link {

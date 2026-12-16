@@ -91,7 +91,7 @@ Skala yang dipakai:
 - **Section:** `py-14 sm:py-16 lg:py-20` atau `lg:py-24` untuk section utama; jarak antar blok memakai kelipatan `4`/`6`/`8`/`10`.
 - **Grid:**
   - Hero: 1 kolom di mobile, `lg:grid-cols-[1.15fr_0.85fr]` di desktop.
-  - Studi kasus: 1 kolom → `md:grid-cols-2` → `lg:grid-cols-3`.
+  - Proyek: 1 kolom → `md:grid-cols-2` → `lg:grid-cols-3`.
   - Keahlian: `lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]`.
 - **Radius:** `rounded-md` untuk kontrol kecil, `rounded-lg` untuk tombol, `rounded-xl` untuk kartu, `rounded-2xl` untuk panel besar dan bingkai foto.
 - **Scroll offset:** `scroll-padding-top: 5rem` dan `scroll-mt-20` agar anchor tidak tertutup header.
@@ -108,7 +108,8 @@ Komponen kustom didefinisikan di `@layer components` pada `src/css/input.css`.
 | Link navigasi desktop | `.nav-link` | `min-h-11`, teks `muted`, hover `bg-ink/5`, state aktif `bg-ink/5 text-ink` |
 | Link navigasi mobile | `.mobile-link` | `min-h-11`, state aktif `bg-navy text-paper` / `dark:bg-sky dark:text-night` |
 | Chip keahlian | `.skill-chip` | `min-h-9`, border `line`, latar `surface` |
-| Kartu studi kasus | `.case-card` | `rounded-xl`, border `line`, latar `surface`, padding `p-5 sm:p-6` |
+| Kartu proyek | `.project-card` | `rounded-xl`, border `line`, latar `surface`, padding `p-5 sm:p-6` |
+| Tautan proyek | `.project-link` | `min-h-11`, teks `navy` / `sky`, ikon tautan eksternal |
 | Tautan kontak | `.contact-link` | `min-h-11`, latar `bg-navy-deep/40`, teks `paper`, hover `bg-navy-deep/70` |
 | Tombol salin | `.copy-button` | Gaya sejajar `.contact-link`, `text-sm font-semibold` |
 | Toast | `.toast` | Fixed bawah, `bg-ink text-paper` / `dark:bg-sky dark:text-night`, transisi 200ms |
